@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14264a">
+<title>Customer Registration | Krishna Mobile Repairing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:linear-gradient(135deg,#101a35,#2457e6);font-family:Arial,sans-serif;color:#172033}
+.card{width:min(100%,470px);background:#fff;border-radius:22px;padding:30px;box-shadow:0 22px 70px #0004}.brand{font-size:13px;letter-spacing:1.5px;font-weight:800;color:#2457e6}
+.tag{display:inline-block;background:#eaf2ff;color:#2457e6;border-radius:30px;padding:7px 12px;font-size:12px;font-weight:bold;margin-top:18px}
+h1{font-size:28px;margin:14px 0 8px}.sub{color:#667085;line-height:1.55;margin:0 0 22px}.field{margin:17px 0}.field label{display:block;font-size:14px;font-weight:700;margin-bottom:8px}
+.field input{width:100%;padding:15px;border:1px solid #d7dfed;border-radius:11px;font-size:16px}.field input:focus{outline:3px solid #2457e633;border-color:#2457e6}
+button{width:100%;border:0;border-radius:11px;background:#2457e6;color:#fff;font-weight:800;font-size:16px;padding:16px;margin-top:12px;cursor:pointer}
+.note{font-size:12px;color:#667085;line-height:1.5;margin-top:16px}.required{color:#d33}
+</style></head><body><main class="card">
+<div class="brand">KRISHNA MOBILE REPAIRING</div><div class="tag">CUSTOMER REGISTRATION</div>
+<h1>Welcome! 👋</h1><p class="sub">वेबसाइट पर आगे बढ़ने के लिए कृपया अपना नाम और 10 अंकों का मोबाइल नंबर भरें।</p>
+<form name="customer-registration" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+<input type="hidden" name="form-name" value="customer-registration"><input type="hidden" id="regSource" name="registration-source" value="Website">
+<p hidden><label>Do not fill this: <input name="bot-field"></label></p>
+<div class="field"><label for="customerName">आपका नाम <span class="required">*</span></label><input id="customerName" name="name" type="text" autocomplete="name" maxlength="80" placeholder="अपना पूरा नाम लिखें" required></div>
+<div class="field"><label for="customerMobile">मोबाइल नंबर <span class="required">*</span></label><input id="customerMobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel" pattern="[6-9][0-9]{9}" minlength="10" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+<button type="submit">Submit करें और वेबसाइट खोलें →</button></form>
+<p class="note">आपकी जानकारी ग्राहक रिकॉर्ड के लिए रखी जाएगी और सार्वजनिक रूप से नहीं दिखाई जाएगी।</p>
+</main><script>const p=new URLSearchParams(location.search);if(p.get('source')==='qr')document.getElementById('regSource').value='QR code';</script></body></html>
